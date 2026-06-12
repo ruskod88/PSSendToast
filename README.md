@@ -62,7 +62,7 @@ Send-Toast -Title "Build Complete" -Message "Your deployment finished successful
 | `Sound`        | No       | `Default`                           | `Default`, `IM`, `Mail`, or `Reminder` |
 | `HeroImage`    | No       | (none)                              | Path to a hero/banner image |
 | `BadgeImage`   | No       | `C:\temp\logo.png`                  | Path to the circular app logo override image |
-| `AppId`        | No       | `Windows.SystemToast.Winlogon`     | AUMID used as the notification source |
+| `AppId`        | No       | `Windows.ActionCenter.UrgentNotification`     | AUMID used as the notification source |
 
 ## License
 
