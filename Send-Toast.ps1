@@ -42,7 +42,7 @@
     The App User Model ID (AUMID) used as the notification source.
     Run (Get-ChildItem 'HKLM:\Software\Classes\AppUserModelId\').Name to list
     available AUMIDs, or register a custom one (see README).
-    Defaults to "Windows.SystemToast.Winlogon".
+    Defaults to "Windows.ActionCenter.UrgentNotification".
 
 .EXAMPLE
     Send-Toast -Title "Build Complete" -Message "Deployment finished successfully." `
@@ -80,7 +80,7 @@ function Send-Toast {
         [string]$BadgeImage = "C:\temp\logo.png",
 
         [ValidateNotNullOrEmpty()]
-        [string]$AppId = "Windows.SystemToast.Winlogon"
+        [string]$AppId = "Windows.ActionCenter.UrgentNotification"
     )
 
     [Windows.UI.Notifications.ToastNotificationManager, Windows.UI.Notifications, ContentType = WindowsRuntime] | Out-Null
